@@ -1,16 +1,5 @@
 [
  {
-  "title": "Regional Customer Service & Export Supervisor (EMEA)",
-  "company": "",
-  "location": "Kuala Lumpur",
-  "salary_min": 20000,
-  "salary_max": 25000,
-  "url": "https://www.michaelpage.com.my/job-detail/regional-customer-service-export-supervisor-emea/ref/jn-122026-7168453",
-  "posted": "",
-  "source": "Michael Page",
-  "hybrid": true
- },
- {
   "title": "Regional Customer Service Operations Manager (GBS)",
   "company": "",
   "location": "Kuala Lumpur",
@@ -28,6 +17,17 @@
   "salary_min": 20000,
   "salary_max": 25000,
   "url": "https://www.michaelpage.com.my/job-detail/export-management/ref/jn-122026-7166184",
+  "posted": "",
+  "source": "Michael Page",
+  "hybrid": true
+ },
+ {
+  "title": "Regional Customer Service & Export Supervisor (EMEA)",
+  "company": "",
+  "location": "Kuala Lumpur",
+  "salary_min": 5000,
+  "salary_max": 8333,
+  "url": "https://www.michaelpage.com.my/job-detail/regional-customer-service-export-supervisor-emea/ref/jn-122026-7168453",
   "posted": "",
   "source": "Michael Page",
   "hybrid": true
