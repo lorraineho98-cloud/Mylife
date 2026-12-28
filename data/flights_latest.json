@@ -9,7 +9,7 @@
   "airline": "AK",
   "departure_at": "2026-12-30T14:55:00+08:00",
   "url": "https://www.aviasales.com/search/KUL3012PEN1?t=AK17986425001798646400000065KULPEN_2189ec5b785629739f47f9f8503c2749_2353&search_date=21122026&expected_price_uuid=01a2978a-5a3e-8031-6bc2-b17d6542d12f&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DDEt7A6StBaRA1-pJB0TZw&expected_price_source=share&expected_price_currency=myr&expected_price=119",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -174,6 +174,10 @@
    {
     "date": "2026-12-27",
     "price": 119
+   },
+   {
+    "date": "2026-12-28",
+    "price": 119
    }
   ]
  },
@@ -183,11 +187,11 @@
   "destination": "LGK",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 233,
+  "price": 208,
   "airline": "AK",
-  "departure_at": "2026-12-31T18:00:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112LGK1?t=AK17987400001798744500000075KULLGK_46247a11eae87fc228c6a4c7a86ed6f6_4583&search_date=26122026&expected_price_uuid=01a2b4b9-bc2a-8030-e2ed-8fe433eff9c1&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LE8evf2ByKBTty0n5lAq-A&expected_price_source=share&expected_price_currency=myr&expected_price=233",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-31T16:50:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112LGK1?t=AK17987358001798740000000070KULLGK_f48ddd38e0c567f0639742cabf653dd5_4109&search_date=28122026&expected_price_uuid=01a2baf9-1450-8030-67ed-f20b583efc4b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=r_3As8tEvNVE4iMA0buRWQ&expected_price_source=share&expected_price_currency=myr&expected_price=208",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -352,6 +356,10 @@
    {
     "date": "2026-12-27",
     "price": 233
+   },
+   {
+    "date": "2026-12-28",
+    "price": 208
    }
   ],
   "live": {
@@ -367,11 +375,11 @@
   "destination": "BKI",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 247,
+  "price": 282,
   "airline": "AK",
-  "departure_at": "2026-12-31T06:05:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112BKI1?t=AK17986971001798707000000165KULBKI_e3f2fc5da701f629ba13453f78c298db_4931&search_date=21122026&expected_price_uuid=01a2960c-e519-8031-2c94-d4ae9e41ae66&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dhJkwVsW8-NaZm5N7rMFNA&expected_price_source=share&expected_price_currency=myr&expected_price=247",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-31T07:00:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112BKI1?t=AK17987004001798710000000160KULBKI_9aea17981d94fec356e6dde91c3c40ab_5545&search_date=27122026&expected_price_uuid=01a2b856-5d71-8030-211f-d822289d1eaf&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5lGlT811FFso-GtibJ8IpQ&expected_price_source=share&expected_price_currency=myr&expected_price=282",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -536,6 +544,10 @@
    {
     "date": "2026-12-27",
     "price": 247
+   },
+   {
+    "date": "2026-12-28",
+    "price": 282
    }
   ],
   "live": {
@@ -555,7 +567,7 @@
   "airline": "AK",
   "departure_at": "2026-12-29T22:15:00+08:00",
   "url": "https://www.aviasales.com/search/KUL2912KCH1?t=AK17985825001798589400000115KULKCH_d431132720993b6bf82c231cee7fb6b3_7169&search_date=26122026&expected_price_uuid=01a2b07c-62a2-8030-a6e4-b92ce05a1e39&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NcQgHiyBJbMatCxXbiSESQ&expected_price_source=share&expected_price_currency=myr&expected_price=364",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -720,6 +732,10 @@
    {
     "date": "2026-12-27",
     "price": 364
+   },
+   {
+    "date": "2026-12-28",
+    "price": 364
    }
   ],
   "live": {
@@ -735,11 +751,11 @@
   "destination": "BKK",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 264,
+  "price": 285,
   "airline": "VZ",
   "departure_at": "2026-12-31T21:30:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112BKK1?t=VZ17987526001798757100000135KULBKK_df9e5ed2174d9da5a6bfa327ca6ed600_5196&search_date=25122026&expected_price_uuid=01a2ade6-2b68-8030-a26a-9927b3ed5c01&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2hie9VA5klNejHqL1OxGDQ&expected_price_source=share&expected_price_currency=myr&expected_price=264",
-  "date": "2026-12-27",
+  "url": "https://www.aviasales.com/search/KUL3112BKK1?t=VZ17987526001798757100000135KULBKK_df9e5ed2174d9da5a6bfa327ca6ed600_5596&search_date=27122026&expected_price_uuid=01a2b87b-a410-8030-2eb8-6539b236b606&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2hie9VA5klNejHqL1OxGDQ&expected_price_source=share&expected_price_currency=myr&expected_price=285",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -904,6 +920,10 @@
    {
     "date": "2026-12-27",
     "price": 264
+   },
+   {
+    "date": "2026-12-28",
+    "price": 285
    }
   ],
   "live": {
@@ -923,7 +943,7 @@
   "airline": "OD",
   "departure_at": "2026-12-30T00:10:00+08:00",
   "url": "https://www.aviasales.com/search/KUL3012TYO1?t=OD17985894001798619100000435KULNRT_b78adc8102ba6768d8198bfc3de54734_14531&search_date=21122026&expected_price_uuid=01a2993c-2ed9-8031-2af4-0a5d45de3ef7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vfdf46DnOWNCTVIfR9vFgw&expected_price_source=share&expected_price_currency=myr&expected_price=733",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -1088,6 +1108,10 @@
    {
     "date": "2026-12-27",
     "price": 733
+   },
+   {
+    "date": "2026-12-28",
+    "price": 733
    }
   ],
   "live": {
@@ -1103,11 +1127,11 @@
   "destination": "SEL",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 700,
+  "price": 587,
   "airline": "OD",
-  "departure_at": "2026-12-29T22:00:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL2912SEL1?t=OD17985816001798609800000410KULICN_3513c7f6b188c6d9a6b0bdaa9705af9a_13772&search_date=27122026&expected_price_uuid=01a2b61b-83eb-8030-e29f-3532d7f64fb5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GIYG0y8BWFxhcEYm14-WcA&expected_price_source=share&expected_price_currency=myr&expected_price=700",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-31T22:00:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112SEL1?t=OD17987544001798782600000410KULICN_b9a90752f997306cdd38598bad9a33ef_11537&search_date=27122026&expected_price_uuid=01a2b8e3-a4ef-8030-e6c9-555688eca174&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GIYG0y8BWFxhcEYm14-WcA&expected_price_source=share&expected_price_currency=myr&expected_price=587",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -1272,12 +1296,16 @@
    {
     "date": "2026-12-27",
     "price": 700
+   },
+   {
+    "date": "2026-12-28",
+    "price": 587
    }
   ],
   "live": {
-   "price": 669.0,
+   "price": 546.0,
    "currency": "MYR",
-   "checked_at": "2026-12-07",
+   "checked_at": "2026-12-28",
    "departure_date": "2026-12-31"
   }
  },
@@ -1287,11 +1315,11 @@
   "destination": "HKG",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 477,
-  "airline": "AK",
-  "departure_at": "2026-12-30T21:20:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3012HKG1?t=UO17986656001798834800002820KULPENHKG_2d34a9b4054a3632d43cf9af683c0286_9492&search_date=24122026&expected_price_uuid=01a2a5ec-bf67-8030-ea09-75b25766013f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QsYEjk-7WQGE-a2J9M1xkw&expected_price_source=share&expected_price_currency=myr&expected_price=477",
-  "date": "2026-12-27",
+  "price": 492,
+  "airline": "OD",
+  "departure_at": "2026-12-31T10:10:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112HKG1?t=OD17987118001798726200000240KULHKG_e8d88c51183bb75a1986cb28e97e1e40_9675&search_date=27122026&expected_price_uuid=01a2b7a5-6cd1-8040-2ec6-ebecdad2eb43&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IkA3CvNrReZ8E4KsdMO6mw&expected_price_source=share&expected_price_currency=myr&expected_price=492",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -1456,6 +1484,10 @@
    {
     "date": "2026-12-27",
     "price": 477
+   },
+   {
+    "date": "2026-12-28",
+    "price": 492
    }
   ]
  },
@@ -1465,11 +1497,11 @@
   "destination": "SHA",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 389,
+  "price": 388,
   "airline": "9C",
   "departure_at": "2026-12-30T17:55:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3012SHA1?t=9C17986533001798673400000335KULPVG_880a1722bcf19b501656e1e15bec70e3_7659&search_date=26122026&expected_price_uuid=01a2b08b-6547-8040-acf9-ac1dd024a630&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NlIjWmbRq3ad8_3Ab7AVvA&expected_price_source=share&expected_price_currency=myr&expected_price=389",
-  "date": "2026-12-27",
+  "url": "https://www.aviasales.com/search/KUL3012SHA1?t=9C17986533001798673400000335KULPVG_880a1722bcf19b501656e1e15bec70e3_7672&search_date=28122026&expected_price_uuid=01a2bb63-724e-8030-66dd-4bf1ca4ba258&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NlIjWmbRq3ad8_3Ab7AVvA&expected_price_source=share&expected_price_currency=myr&expected_price=388",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -1634,6 +1666,10 @@
    {
     "date": "2026-12-27",
     "price": 389
+   },
+   {
+    "date": "2026-12-28",
+    "price": 388
    }
   ],
   "live": {
@@ -1649,11 +1685,11 @@
   "destination": "BJS",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 617,
-  "airline": "CZ",
-  "departure_at": "2026-12-31T16:10:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112BJS1?t=CZ17987334001798800000001110KULSZXPKX_7571f73c1cd6e745b10691d188e41d3d_12305&search_date=21122026&expected_price_uuid=01a29683-a38c-8030-289a-e6e76c01487a&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=3WKAZYrUyO8hGpZYW9Nf5w&expected_price_source=share&expected_price_currency=myr&expected_price=617",
-  "date": "2026-12-27",
+  "price": 614,
+  "airline": "ZH",
+  "departure_at": "2026-12-30T19:40:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3012BJS1?t=ZH17986596001798714800000920KULSZXPEK_e08c14a2ae23dd13202a59a169929230_12073&search_date=27122026&expected_price_uuid=01a2b698-906a-8030-2474-543537418bbc&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=VzrM6cuLDy4iGbJEHpctog&expected_price_source=share&expected_price_currency=myr&expected_price=614",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -1818,6 +1854,10 @@
    {
     "date": "2026-12-27",
     "price": 617
+   },
+   {
+    "date": "2026-12-28",
+    "price": 614
    }
   ],
   "live": {
@@ -1837,7 +1877,7 @@
   "airline": "TR",
   "departure_at": "2026-12-31T22:00:00+08:00",
   "url": "https://www.aviasales.com/search/KUL3112CAN1?t=TR17987544001798795800000690KULSINCAN_c437c0a316848836e124035096515db5_8970&search_date=25122026&expected_price_uuid=01a2ae0f-b597-8030-2069-a183715c7a68&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=m_ruAOtyl_R4cSGgIlXW9A&expected_price_source=share&expected_price_currency=myr&expected_price=455",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -2002,6 +2042,10 @@
    {
     "date": "2026-12-27",
     "price": 455
+   },
+   {
+    "date": "2026-12-28",
+    "price": 455
    }
   ],
   "live": {
@@ -2021,7 +2065,7 @@
   "airline": "AK",
   "departure_at": "2026-12-29T21:55:00+08:00",
   "url": "https://www.aviasales.com/search/KUL2912SZX1?t=AK17985813001798596600000255KULSZX_8e88274018af4247781d2bdb56a8b04a_10337&search_date=22122026&expected_price_uuid=01a29fc7-0ee1-8031-6644-2c9bc2587214&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5eheX9kOgflUO9mFtaWKGQ&expected_price_source=share&expected_price_currency=myr&expected_price=522",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -2186,6 +2230,10 @@
    {
     "date": "2026-12-27",
     "price": 522
+   },
+   {
+    "date": "2026-12-28",
+    "price": 522
    }
   ],
   "live": {
@@ -2201,11 +2249,11 @@
   "destination": "CTU",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 694,
-  "airline": "HO",
-  "departure_at": "2026-12-27T04:10:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL2712CTU1?t=HO17983446001798397700000885KULWUXTFU_518a13de5840f7de4bfaf31e89fd5bc8_13844&search_date=17122026&expected_price_uuid=01a2844e-048e-8030-aca3-d206ec75d9df&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=IsBgZvVJ6uAIg97gjaGzFg&expected_price_source=share&expected_price_currency=myr&expected_price=694",
-  "date": "2026-12-24",
+  "price": 457,
+  "airline": "OD",
+  "departure_at": "2026-12-30T21:35:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3012CTU1?t=OD17986665001798683600000285KULTFU_a78a8017f86bf72caa43a02d477c497d_8995&search_date=27122026&expected_price_uuid=01a2b7f7-7cd0-8040-6282-1f4d9e36d570&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YKMGXtn7Jnj__dfQnVJrrA&expected_price_source=share&expected_price_currency=myr&expected_price=457",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -2358,12 +2406,16 @@
    {
     "date": "2026-12-24",
     "price": 694
+   },
+   {
+    "date": "2026-12-28",
+    "price": 457
    }
   ],
   "live": {
-   "price": 743.0,
+   "price": 633.0,
    "currency": "MYR",
-   "checked_at": "2026-11-29",
+   "checked_at": "2026-12-28",
    "departure_date": "2026-12-30"
   }
  },
@@ -2521,11 +2573,11 @@
   "destination": "MFM",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 537,
+  "price": 640,
   "airline": "AK",
-  "departure_at": "2026-12-28T08:20:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL2812MFM1?t=AK17984460001798460400000240KULMFM_70d299cac57c0379c2bb570cdf8632aa_10598&search_date=24122026&expected_price_uuid=01a2a8f8-33fa-8030-63bc-ac694b2e5b57&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=P13oKBNbofq3b2xMtnRpNw&expected_price_source=share&expected_price_currency=myr&expected_price=537",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-30T08:20:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3012MFM1?t=AK17986188001798633200000240KULMFM_7d6e9516cfc5e89cffa399e8a652678c_12611&search_date=24122026&expected_price_uuid=01a2a8a7-b96e-8031-6b44-3328cc3ab023&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=P13oKBNbofq3b2xMtnRpNw&expected_price_source=share&expected_price_currency=myr&expected_price=640",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -2690,6 +2742,10 @@
    {
     "date": "2026-12-27",
     "price": 537
+   },
+   {
+    "date": "2026-12-28",
+    "price": 640
    }
   ],
   "live": {
@@ -2881,11 +2937,11 @@
   "destination": "SIN",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 375,
-  "airline": "AK",
-  "departure_at": "2026-12-31T06:05:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112SIN1?t=AK17986971001798701300000070KULSIN_3d6c016b6cafb6f44475397e1429cdd0_7365&search_date=27122026&expected_price_uuid=01a2b615-148f-8030-226b-9a9136ccfd97&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fr7Kud7reJrAQvYcE3kQBA&expected_price_source=share&expected_price_currency=myr&expected_price=375",
-  "date": "2026-12-27",
+  "price": 401,
+  "airline": "OD",
+  "departure_at": "2026-12-31T07:30:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112SIN1?t=OD17987022001798706100000065SZBSIN_af428bcb69348df1eabae9932ae68feb_7922&search_date=28122026&expected_price_uuid=01a2ba99-574f-8031-6adb-9598bcabbe50&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U-QRRl1aDzugRFu8cj6lhA&expected_price_source=share&expected_price_currency=myr&expected_price=401",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -3050,6 +3106,10 @@
    {
     "date": "2026-12-27",
     "price": 375
+   },
+   {
+    "date": "2026-12-28",
+    "price": 401
    }
   ],
   "live": {
@@ -3065,11 +3125,11 @@
   "destination": "JKT",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 281,
-  "airline": "QG",
-  "departure_at": "2026-12-31T20:10:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112JKT1?t=QG17987478001798753200000150KULCGK_e3e3a7e230259885bc34fadf9bc32102_5539&search_date=24122026&expected_price_uuid=01a2a8b8-9eed-8030-213b-836303f485b6&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CHzeQe6M9UuMZbMMqSwOzQ&expected_price_source=share&expected_price_currency=myr&expected_price=281",
-  "date": "2026-12-27",
+  "price": 283,
+  "airline": "AK",
+  "departure_at": "2026-12-31T19:00:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112JKT1?t=AK17987436001798748400000140KULCGK_96accaded26a0cad878ac94e1ae4b9ad_5556&search_date=27122026&expected_price_uuid=01a2b87c-bfca-8030-e4df-6f8c4e6ce8fa&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8zP-hDsz4oxepGWkfIV2rw&expected_price_source=share&expected_price_currency=myr&expected_price=283",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -3234,6 +3294,10 @@
    {
     "date": "2026-12-27",
     "price": 281
+   },
+   {
+    "date": "2026-12-28",
+    "price": 283
    }
   ],
   "live": {
@@ -3249,11 +3313,11 @@
   "destination": "DPS",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 266,
+  "price": 277,
   "airline": "OD",
-  "departure_at": "2026-12-31T16:45:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112DPS1?t=OD17987355001798746900000190KULDPS_b824ef1faf8ba50e31540052b6e71826_5234&search_date=27122026&expected_price_uuid=01a2b5e1-9898-8030-ea96-54e3f510dea7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d-5Y_-CtUDaZL2XroQMpwA&expected_price_source=share&expected_price_currency=myr&expected_price=266",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-31T17:15:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112DPS1?t=OD17987373001798748700000190KULDPS_a96c37b59271fc63888d6936da5b4c7a_5472&search_date=28122026&expected_price_uuid=01a2ba94-73f7-8031-6ec0-6b3fdde02efc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=twfW76tY_bEfiVRbFkWdDg&expected_price_source=share&expected_price_currency=myr&expected_price=277",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -3418,6 +3482,10 @@
    {
     "date": "2026-12-27",
     "price": 266
+   },
+   {
+    "date": "2026-12-28",
+    "price": 277
    }
   ],
   "live": {
@@ -3433,11 +3501,11 @@
   "destination": "HAN",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 425,
-  "airline": "AK",
-  "departure_at": "2026-12-31T14:40:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112HAN1?t=VJ17987280001798749900000425KULPQCHAN_b094b38b5878115472a27e403a0dab5c_8457&search_date=20122026&expected_price_uuid=01a29267-6b77-8031-64d9-34f665b41274&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1Msn3g0p6q7Rj8DwZ904JA&expected_price_source=share&expected_price_currency=myr&expected_price=425",
-  "date": "2026-12-27",
+  "price": 395,
+  "airline": "OD",
+  "departure_at": "2026-12-31T09:30:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112HAN1?t=OD17987094001798717800000200KULHAN_75278df46382861ca053e479b9951e37_7757&search_date=27122026&expected_price_uuid=01a2b6fd-d575-8040-2f12-efb8e01b3246&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WVkyzGKzeErl6PgnEom0SQ&expected_price_source=share&expected_price_currency=myr&expected_price=395",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -3602,6 +3670,10 @@
    {
     "date": "2026-12-27",
     "price": 425
+   },
+   {
+    "date": "2026-12-28",
+    "price": 395
    }
   ],
   "live": {
@@ -3617,11 +3689,11 @@
   "destination": "SGN",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 325,
+  "price": 326,
   "airline": "AK",
-  "departure_at": "2026-12-30T18:45:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3012SGN1?t=AK17986563001798660800000135KULSGN_6915d023f7264c918812b52dfecaa311_6475&search_date=21122026&expected_price_uuid=01a296cd-4d43-8030-67a4-5f1539bf556c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=KyWIS_3pDTuly2RnyN5PwQ&expected_price_source=share&expected_price_currency=myr&expected_price=325",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-31T07:00:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112SGN1?t=AK17987004001798704300000125KULSGN_4d62993bad348f07bfed1881bd29e104_6433&search_date=21122026&expected_price_uuid=01a299c9-9ba8-8031-6961-29aa73b2b5a6&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qCQjpYGt8xu8RwA7jOgqNQ&expected_price_source=share&expected_price_currency=myr&expected_price=326",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -3786,6 +3858,10 @@
    {
     "date": "2026-12-27",
     "price": 325
+   },
+   {
+    "date": "2026-12-28",
+    "price": 326
    }
   ]
  },
@@ -3795,11 +3871,11 @@
   "destination": "HKT",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 232,
-  "airline": "OD",
-  "departure_at": "2026-12-31T12:00:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112HKT1?t=OD17987184001798720200000090KULHKT_7145b1d4770bba608b596ef84f098954_4570&search_date=27122026&expected_price_uuid=01a2b615-07a0-8030-ef6a-b385ebde64a3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lhzjz40CQTJ5l1wQIw21eg&expected_price_source=share&expected_price_currency=myr&expected_price=232",
-  "date": "2026-12-27",
+  "price": 264,
+  "airline": "AK",
+  "departure_at": "2026-12-31T07:00:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112HKT1?t=AK17987004001798702800000100KULHKT_19eaeb559769deb0f2b4fe269c163fab_5220&search_date=28122026&expected_price_uuid=01a2bac6-11f5-8030-6afb-dac35a0e9bf1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=t2tS_ALDntIZH6qV1C106A&expected_price_source=share&expected_price_currency=myr&expected_price=264",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -3964,6 +4040,10 @@
    {
     "date": "2026-12-27",
     "price": 232
+   },
+   {
+    "date": "2026-12-28",
+    "price": 264
    }
   ],
   "live": {
@@ -3979,11 +4059,11 @@
   "destination": "MNL",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 572,
-  "airline": "FY",
-  "departure_at": "2026-12-30T18:40:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3012MNL1?t=TR17986560001798781400002090SZBKBRSINMNL_2f275613ac1144e12bb394cb5315d697_11376&search_date=24122026&expected_price_uuid=01a2a60d-cccc-8030-236b-e50cb95b14b8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MKwr-Toep43uy--IC0K6uA&expected_price_source=share&expected_price_currency=myr&expected_price=572",
-  "date": "2026-12-27",
+  "price": 619,
+  "airline": "AK",
+  "departure_at": "2026-12-31T18:20:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112MNL1?t=AK17987412001798755900000245KULMNL_9a8df94cd06a34229a59da0cd1af5139_12243&search_date=28122026&expected_price_uuid=01a2bb8a-1580-8030-298e-ee3fbda51276&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5s7U-YJOsa7cjjhXr5SLlQ&expected_price_source=share&expected_price_currency=myr&expected_price=619",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -4148,6 +4228,10 @@
    {
     "date": "2026-12-27",
     "price": 572
+   },
+   {
+    "date": "2026-12-28",
+    "price": 619
    }
   ],
   "live": {
@@ -4167,7 +4251,7 @@
   "airline": "OD",
   "departure_at": "2026-12-31T23:00:00+08:00",
   "url": "https://www.aviasales.com/search/KUL3112OSA1?t=OD17987580001798784700000385KULKIX_1ca05588ba34b731af7fa43a091d8ecd_14929&search_date=24122026&expected_price_uuid=01a2a947-0bd1-8031-62f2-9bf9573fa92e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zadL43nl3q9kVLCI8VMw9g&expected_price_source=share&expected_price_currency=myr&expected_price=757",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -4332,6 +4416,10 @@
    {
     "date": "2026-12-27",
     "price": 757
+   },
+   {
+    "date": "2026-12-28",
+    "price": 757
    }
   ],
   "live": {
@@ -4351,7 +4439,7 @@
   "airline": "TR",
   "departure_at": "2026-12-29T22:00:00+08:00",
   "url": "https://www.aviasales.com/search/KUL2912SYD1?t=TR17985816001798656600001070KULSINSYD_a43e6512e14acc5363c6d6827fa1f443_19235&search_date=22122026&expected_price_uuid=01a29d6c-c850-8030-eb2b-4710f305edca&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N1f6fDibO01oDFZ_qI9Ujw&expected_price_source=share&expected_price_currency=myr&expected_price=973",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -4516,6 +4604,10 @@
    {
     "date": "2026-12-27",
     "price": 973
+   },
+   {
+    "date": "2026-12-28",
+    "price": 973
    }
   ]
  },
@@ -4529,7 +4621,7 @@
   "airline": "D7",
   "departure_at": "2026-12-31T12:45:00+08:00",
   "url": "https://www.aviasales.com/search/KUL3112MEL1?t=D717987211001798760700000480KULMEL_b85f1b2c3d13d019d5c14be7646d85b8_12906&search_date=27122026&expected_price_uuid=01a2b55d-ed71-8040-aa25-de0ad0f61ff5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AI9mn4aBRIr4XpBBbvV8gQ&expected_price_source=share&expected_price_currency=myr&expected_price=656",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -4694,6 +4786,10 @@
    {
     "date": "2026-12-27",
     "price": 656
+   },
+   {
+    "date": "2026-12-28",
+    "price": 656
    }
   ],
   "live": {
@@ -4713,7 +4809,7 @@
   "airline": "CA",
   "departure_at": "2026-12-29T18:45:00+08:00",
   "url": "https://www.aviasales.com/search/KUL2912LON1?t=CA17985699001798650600001825KULTFULGW_07986853e0224cdb83bd9b5331c447f6_27204&search_date=22122026&expected_price_uuid=01a29d6d-942c-8030-2979-fad4ecdc49d6&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=FBbej57plzY4QwC012Ci5A&expected_price_source=share&expected_price_currency=myr&expected_price=1377",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -4878,6 +4974,10 @@
    {
     "date": "2026-12-27",
     "price": 1377
+   },
+   {
+    "date": "2026-12-28",
+    "price": 1377
    }
   ],
   "live": {
@@ -4897,7 +4997,7 @@
   "airline": "EY",
   "departure_at": "2026-12-29T09:30:00+08:00",
   "url": "https://www.aviasales.com/search/KUL2912PAR1?t=EY17985366001798570500000985KULAUHCDG_4997c93ca123f99db0916ba116be1614_32998&search_date=22122026&expected_price_uuid=01a29d6e-2bbe-8031-6921-44aaf7875400&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EkrNpJno8TZENNHwH__pOA&expected_price_source=share&expected_price_currency=myr&expected_price=1670",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -5062,6 +5162,10 @@
    {
     "date": "2026-12-27",
     "price": 1670
+   },
+   {
+    "date": "2026-12-28",
+    "price": 1670
    }
   ],
   "live": {
@@ -5081,7 +5185,7 @@
   "airline": "WY",
   "departure_at": "2026-12-29T21:35:00+08:00",
   "url": "https://www.aviasales.com/search/KUL2912DXB1?t=WY17985801001798624800000985KULMCTDXB_0d8d7f87a84b38b053ac5742b70ef1d3_26026&search_date=26122026&expected_price_uuid=01a2b0e5-5fb9-8031-2c3e-07fc21c3e8d6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Vv6lW6oGZ81GTlsSKXc0Q&expected_price_source=share&expected_price_currency=myr&expected_price=1323",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -5246,6 +5350,10 @@
    {
     "date": "2026-12-27",
     "price": 1323
+   },
+   {
+    "date": "2026-12-28",
+    "price": 1323
    }
   ],
   "live": {
@@ -5261,11 +5369,11 @@
   "destination": "IST",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 817,
-  "airline": "TK",
-  "departure_at": "2026-12-28T08:15:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL2812IST1?t=TK17984457001798468800000685KULIST_d2472efe0a7b40a802a7a370babc9725_16073&search_date=26122026&expected_price_uuid=01a2b21f-a975-8030-6359-2d4a5d485624&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=z54sNcA4Fwktg_n17-pQww&expected_price_source=share&expected_price_currency=myr&expected_price=817",
-  "date": "2026-12-27",
+  "price": 1001,
+  "airline": "D7",
+  "departure_at": "2026-12-30T09:20:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3012IST1?t=D717986224001798646700000705KULSAW_759efba06857203b657f5b638207ea29_19677&search_date=27122026&expected_price_uuid=01a2b859-33a5-8030-2760-c3d3983a1680&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=-LDvHinb73O1Pib--NriJg&expected_price_source=share&expected_price_currency=myr&expected_price=1001",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -5430,6 +5538,10 @@
    {
     "date": "2026-12-27",
     "price": 817
+   },
+   {
+    "date": "2026-12-28",
+    "price": 1001
    }
   ],
   "live": {
@@ -5445,11 +5557,11 @@
   "destination": "DEL",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 762,
-  "airline": "OD",
-  "departure_at": "2026-12-27T17:35:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL2712DEL1?t=OD17983929001798403700000330KULDEL_76c5f8c186e43efcd68460880db173bd_15021&search_date=24122026&expected_price_uuid=01a2a8ad-6a45-8030-ea8e-c8bd2bd66c2d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JlWc9Fd274aPEfradxEGXQ&expected_price_source=share&expected_price_currency=myr&expected_price=762",
-  "date": "2026-12-27",
+  "price": 777,
+  "airline": "AI",
+  "departure_at": "2026-12-30T23:00:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3012DEL1?t=AI17986716001798683600000350KULDEL_3bd7a718df052394b018471ac0e243c1_15386&search_date=22122026&expected_price_uuid=01a29bba-5e1d-8030-25ab-c8d784954fd3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3ikbcdP5-kG7oU8J_U8yxQ&expected_price_source=share&expected_price_currency=myr&expected_price=777",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -5614,6 +5726,10 @@
    {
     "date": "2026-12-27",
     "price": 762
+   },
+   {
+    "date": "2026-12-28",
+    "price": 777
    }
   ]
  },
@@ -5623,11 +5739,11 @@
   "destination": "CMB",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 637,
+  "price": 786,
   "airline": "AI",
-  "departure_at": "2026-12-30T23:00:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3012CMB1?t=AI17986716001798776600001900KULDELCMB_81b63f699b6e715cc9eab06297e2db24_12529&search_date=27122026&expected_price_uuid=01a2b541-af1f-8031-2d28-7a733cca7f7b&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=oHKsZkh3tTjOOIiyuvYiIw&expected_price_source=share&expected_price_currency=myr&expected_price=637",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-31T23:00:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3112CMB1?t=AI17987580001798800900000865KULDELCMB_5afded6f99f374daf5ff7d88e5df5edb_15470&search_date=26122026&expected_price_uuid=01a2b0af-8755-8030-60ea-3b4e942f9344&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=faLnsE5QtRop2896uVeXew&expected_price_source=share&expected_price_currency=myr&expected_price=786",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -5792,6 +5908,10 @@
    {
     "date": "2026-12-27",
     "price": 637
+   },
+   {
+    "date": "2026-12-28",
+    "price": 786
    }
   ]
  },
@@ -5801,11 +5921,11 @@
   "destination": "MLE",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 472,
+  "price": 488,
   "airline": "AK",
-  "departure_at": "2026-12-31T19:05:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3112MLE1?t=AK17987439001798749000000265KULMLE_1cc8448f1c2bcffc2c8d29f7ae87d448_9289&search_date=27122026&expected_price_uuid=01a2b544-a183-8030-e565-f1a121e86176&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KUFWcy1iBEvv7TSu-wtNIw&expected_price_source=share&expected_price_currency=myr&expected_price=472",
-  "date": "2026-12-27",
+  "departure_at": "2026-12-30T08:30:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL3012MLE1?t=AK17986194001798624200000260KULMLE_5eabd422c6397e1c620ca5578499aafb_9604&search_date=27122026&expected_price_uuid=01a2b7c7-db60-8030-e27a-4dfbb67c2a05&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9s_43gLLlGFRuNKjps1-EA&expected_price_source=share&expected_price_currency=myr&expected_price=488",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -5970,6 +6090,10 @@
    {
     "date": "2026-12-27",
     "price": 472
+   },
+   {
+    "date": "2026-12-28",
+    "price": 488
    }
   ],
   "live": {
@@ -5985,11 +6109,11 @@
   "destination": "PNH",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 557,
-  "airline": "MH",
-  "departure_at": "2026-12-29T09:10:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL2912PNH1?t=MH17985354001798538400000110KULKTI_398a76fc77683a820b39e2674586cae5_11110&search_date=21122026&expected_price_uuid=01a2973c-4d86-8030-a4da-74235ee475b5&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=W9sp5ZhAU-Ok_ccvgXybig&expected_price_source=share&expected_price_currency=myr&expected_price=557",
-  "date": "2026-12-27",
+  "price": 595,
+  "airline": "KT",
+  "departure_at": "2026-12-28T15:50:00+08:00",
+  "url": "https://www.aviasales.com/search/KUL2812PNH1?t=KT17984730001798476300000115KULKTI_76cf565395f6f9938620922a666a155d_11809&search_date=23122026&expected_price_uuid=01a2a198-6efb-8030-af16-3167c30c5b7e&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jZAWjDM1gO4qK1ejtFNHsQ&expected_price_source=share&expected_price_currency=myr&expected_price=595",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -6154,6 +6278,10 @@
    {
     "date": "2026-12-27",
     "price": 557
+   },
+   {
+    "date": "2026-12-28",
+    "price": 595
    }
   ]
  },
@@ -6163,11 +6291,11 @@
   "destination": "JED",
   "depart": "2026-12",
   "currency": "myr",
-  "price": 1156,
+  "price": 1186,
   "airline": "D7",
   "departure_at": "2026-12-30T16:05:00+08:00",
-  "url": "https://www.aviasales.com/search/KUL3012JED1?t=D717986467001798664400000595KULJED_216edcda3919fb18a62cbcefa956a2c7_22911&search_date=23122026&expected_price_uuid=01a2a25a-691c-8030-2633-90674f37b36d&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=UFHkCTtHh26aShN9IivdIg&expected_price_source=share&expected_price_currency=myr&expected_price=1156",
-  "date": "2026-12-27",
+  "url": "https://www.aviasales.com/search/KUL3012JED1?t=D717986467001798664400000595KULJED_216edcda3919fb18a62cbcefa956a2c7_23314&search_date=27122026&expected_price_uuid=01a2b669-ddb6-8031-28a6-2148f311f842&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UFHkCTtHh26aShN9IivdIg&expected_price_source=share&expected_price_currency=myr&expected_price=1186",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -6332,6 +6460,10 @@
    {
     "date": "2026-12-27",
     "price": 1156
+   },
+   {
+    "date": "2026-12-28",
+    "price": 1186
    }
   ]
  },
@@ -6345,7 +6477,7 @@
   "airline": "OD",
   "departure_at": "2026-12-31T17:30:00+08:00",
   "url": "https://www.aviasales.com/search/KUL3112AKL1?t=OD17987382001798848300001535KULMELAKL_2b900e8ca1eeebc5aa5eb26f4d13b896_40233&search_date=26122026&expected_price_uuid=01a2b31f-6cef-8031-623e-bda3f33d2972&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=rMeYE4aYFBPgBDNcXZGoIg&expected_price_source=share&expected_price_currency=myr&expected_price=2045",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "history": [
    {
     "date": "2026-11-15",
@@ -6509,6 +6641,10 @@
    },
    {
     "date": "2026-12-27",
+    "price": 2045
+   },
+   {
+    "date": "2026-12-28",
     "price": 2045
    }
   ]
